@@ -1,0 +1,8 @@
+{
+  "scope": "IEEE CRC-32，支持分段续算与预期校验和比对。",
+  "domain": "标准测试串每个切分点及每个单比特错误。",
+  "mutant": [
+    "    for c in s { state ^= c as u32; for j in 8 { if (state & 1) != 0 { state = (state >> 1) ^ 0xedb88320; } else { state >>= 1; } } }",
+    "    for c in s { state ^= c as u32; for j in 8 { if (state & 1) != 0 { state = (state >> 1) ^ 0xedb88321; } else { state >>= 1; } } }"
+  ]
+}
